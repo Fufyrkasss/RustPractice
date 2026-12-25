@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #0b0b0d;
+    color: #eeeeef;
+    font-family: Arial, sans-serif;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    width: 20%;
+    margin: 50px 0;
+    padding: 75px 30px 35px 4%;
+    border-right: 2px solid #303033;
+}
+
+.logo {
+    display: flex;
+    align-items: flex-start;
+    height: 145px;
+}
+
+.logo i,
+.logo svg {
+    width: 80px;
+    height: 100px;
+    color: #ff5722;
+    stroke-width: 1.2;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+}
+
+nav a,
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #77777d;
+    font-size: 25px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav a i,
+.logout i {
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    stroke-width: 1.8;
+}
+
+nav a .equipment-icon {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+nav a:hover,
+nav a.active,
+.logout:hover {
+    color: #ff5722;
+}
+
+.logout {
+    margin-top: auto;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 58px 2%;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.reports {
+    display: flex;
+    gap: 8px;
+}
+
+.report-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 303px;
+    padding: 52px 8px;
+    border-radius: 18px;
+    background: #171719;
+}
+
+.report-card h2 {
+    margin-bottom: 35px;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.report-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 42px;
+    padding-left: 22px;
+    font-size: 13px;
+}
+
+.marker {
+    width: 9px;
+    height: 11px;
+    flex-shrink: 0;
+    border-radius: 3px;
+}
+
+.green {
+    background: #50b77a;
+}
+
+.orange {
+    background: #ff5722;
+}
+
+.purple {
+    background: #a76bce;
+}

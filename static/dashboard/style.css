@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #0b0b0d;
+    color: #eeeeef;
+    font-family: Arial, sans-serif;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 20%;
+    margin: 50px 0;
+    padding: 75px 30px 35px 4%;
+    border-right: 2px solid #303033;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    height: 145px;
+    display: flex;
+    align-items: flex-start;
+    color: #ff5722;
+}
+
+.logo i,
+.logo svg {
+    width: 80px;
+    height: 100px;
+}
+
+.logo i {
+    stroke-width: 1.2;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+}
+
+nav a,
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #77777d;
+    font-size: 25px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav a i,
+.logout i {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    stroke-width: 1.8;
+}
+
+nav a span,
+.logout span {
+    width: 23px;
+    text-align: center;
+    font-size: 28px;
+}
+
+nav a .equipment-icon {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+nav a:hover,
+nav a.active,
+.logout:hover {
+    color: #ff5722;
+}
+
+.logout {
+    margin-top: auto;
+    border: none;
+    background: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 58px 4% 50px 2%;
+}
+
+.page-header {
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    min-height: 175px;
+    padding: 25px;
+    border: 1px solid #242427;
+    border-radius: 16px;
+    background: #171719;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.2s;
+}
+
+.stat-card:hover {
+    border-color: #ff5722;
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.stat-title {
+    color: #99999f;
+    font-size: 17px;
+}
+
+.stat-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #29201d;
+    color: #ff5722;
+}
+
+.stat-icon i {
+    width: 30px;
+    height: 30px;
+    stroke-width: 1.8;
+}
+
+.stat-icon.blue {
+    color: #579bd0;
+}
+
+.stat-icon.orange {
+    color: #ff5722;
+}
+
+.stat-icon.green {
+    color: #50b77a;
+}
+
+.stat-card h2 {
+    color: #eeeeef;
+    font-size: 38px;
+    font-weight: 400;
+}

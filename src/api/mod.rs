@@ -1,0 +1,10 @@
+pub mod login;
+pub mod logout;
+pub mod register;
+pub mod user;
+pub mod stats;
+pub mod equipment;
+pub mod state;
+pub mod room;
+pub mod request;
+pub mod report;

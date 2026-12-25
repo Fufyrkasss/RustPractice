@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title>
+    <link rel="stylesheet" href="/static/login/auth.css">
+    <script src="/static/login/auth.js" defer></script>
+</head>
+<body>
+    <main class="auth-page">
+        <section class="auth-panel">
+            <h1>Let's log in</h1>
+
+            <form class="auth-form" id="loginForm">
+                <input
+                    type="text"
+                    id="loginName"
+                    name="name"
+                    placeholder="Username"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    name="password"
+                    placeholder="Password"
+                    required
+                >
+
+                <p class="form-message" id="loginError"></p>
+
+                <button type="submit">Log in</button>
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="/sign_up">Register</a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>
